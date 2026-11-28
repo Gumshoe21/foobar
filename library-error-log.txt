@@ -389,3 +389,289 @@ file://D:\Music\Venom\Compilations\2018 - The Singles (Dissonance Productions, D
 file://D:\Music\Venom\Compilations\2018 - The Singles (Dissonance Productions, DISS082CDBX)\CD2 - 1982 - Bloodlust\Venom - The Singles CD2.flac	Unsupported format or corrupted file	134402144659244625
 file://D:\Music\Venom\Compilations\1993 - Skeletons in The Closet (EU, Castle Communications, CCSCD 367)\Venom - 1993 - Skeletons in The Closet.flac	Unsupported format or corrupted file	134402144718084301
 file://D:\Music\Grief - Discography 1992-2006 (Lossless)\1992 - Dismal (Remastered 2015)\Grief - Dismal.ape	Unsupported format or corrupted file	134402276151302637
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1980 - British Steel [CBS (U.K.) 84160]\09 - Steeler.flac	Unsupported format or corrupted file	134402938623650888
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 2\14 - Mother Sun (Live) October 11, 1975 - Slough, England - Slough College.flac	Unsupported format or corrupted file	134402939526099080
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1982 - Screaming For Vengeance [CBS (U.K.) 85941]\02 - Electric Eye.flac	Unsupported format or corrupted file	134402939531736364
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 1\02 - Prophecy.flac	Unsupported format or corrupted file	134402939531748649
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2014 - Redeemer Of Souls [Columbia Sony Music (U.K.) 88843 07243-2]\CD 2\05 - Never Forget.flac	Unsupported format or corrupted file	134402939531748649
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1982 - Screaming For Vengeance [CBS (U.K.) 85941]\07 - Screaming For Vengeance.flac	Unsupported format or corrupted file	134402939533865477
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1990 - Painkiller [CBS (U.K.) 467290]\08 - A Touch Of Evil.flac	Unsupported format or corrupted file	134402939533865477
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2016 - Battle Cry [Columbia Sony Music (U.K.) 19439770642-28]\06 - Halls Of Valhalla (Live 01.08.2015 At Wacken Festival, Germany).flac	Unsupported format or corrupted file	134402939533865477
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1978 - Killing Machine [CBS (U.K.) 83135]\03 - Evening Star.flac	Unsupported format or corrupted file	134402939615727198
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 2\09 - Nostradamus.flac	Unsupported format or corrupted file	134402939615727198
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1981 - Point Of Entry [CBS (U.K.) 84834]\08 - All The Way.flac	Unsupported format or corrupted file	134402939638525723
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1986 - Turbo [CBS (U.K.) 26641]\05 - Rock You All Around The World.flac	Unsupported format or corrupted file	134402939638525723
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 1\09 - Death.flac	Unsupported format or corrupted file	134402939638525723
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 2\03 - White Heat Red Hot (Live) July 29, 1978 - Tokyo, Japan - Yuubin Chokin Hall.flac	Unsupported format or corrupted file	134402939638525723
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1997 - Jugulator [Steamhammer (DE) SPV 085-18782]\02 - Blood Stained.flac	Unsupported format or corrupted file	134402939824377755
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\04 - Jekyll And Hyde.flac	Unsupported format or corrupted file	134402939875655245
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 1\13 - Persecution.flac	Unsupported format or corrupted file	134402939890289458
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1978 - Stained Class [CBS (U.K.) 82430]\01 - Exciter.flac	Unsupported format or corrupted file	134402939901978991
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1977 - Sin After Sin [CBS (U.K.) 82008]\08 - Dissident Aggressor.flac	Unsupported format or corrupted file	134402939904081587
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1979 - Unleashed In The East [CBS (U.K.) 83852]\01 - Exciter.flac	Unsupported format or corrupted file	134402939904081587
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1997 - Jugulator [Steamhammer (DE) SPV 085-18782]\04 - Death Row.flac	Unsupported format or corrupted file	134402939904101848
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1997 - Jugulator [Steamhammer (DE) SPV 085-18782]\06 - Burn In Hell.flac	Unsupported format or corrupted file	134402939906533299
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2005 - Angel Of Retribution [Sony Music (U.K.) 519300]\10 - Lochness.flac	Unsupported format or corrupted file	134402939906555476
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 1\05 - You Don't Have To Be Old To Be Wise (Live) July 22, 1981 - New York, NY - The Palladium.flac	Unsupported format or corrupted file	134402939906575536
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\04 - Come And Get It.flac	Unsupported format or corrupted file	134402939922493871
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1978 - Stained Class [CBS (U.K.) 82430]\08 - Beyond The Realms Of Death.flac	Unsupported format or corrupted file	134402939930357502
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1986 - Turbo [CBS (U.K.) 26641]\02 - Locked In.flac	Unsupported format or corrupted file	134402939931668721
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1986 - Turbo [CBS (U.K.) 26641]\08 - Hot For Love.flac	Unsupported format or corrupted file	134402939969218070
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2014 - Redeemer Of Souls [Columbia Sony Music (U.K.) 88843 07243-2]\CD 2\04 - Bring It On.flac	Unsupported format or corrupted file	134402939981054736
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1997 - Jugulator [Steamhammer (DE) SPV 085-18782]\09 - Bullet Train.flac	Unsupported format or corrupted file	134402940008873199
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\01 - Machine Man.flac	Unsupported format or corrupted file	134402940008899062
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 2\06 - Rock Forever (Live) Killing Machine Tour - February 09, 1979 - Tokyo, Japan - Kōsei Nenkin Kaikan.flac	Unsupported format or corrupted file	134402940010770811
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1979 - Unleashed In The East [CBS (U.K.) 83852]\07 - Victim Of Changes.flac	Unsupported format or corrupted file	134402940034577191
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\01 - Ram It Down.flac	Unsupported format or corrupted file	134402940034577191
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\06 - Blood Red Skies.flac	Unsupported format or corrupted file	134402940034577191
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1990 - Painkiller [CBS (U.K.) 467290]\01 - Painkiller.flac	Unsupported format or corrupted file	134402940034577191
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2014 - Redeemer Of Souls [Columbia Sony Music (U.K.) 88843 07243-2]\CD 1\08 - Cold Blooded.flac	Unsupported format or corrupted file	134402940034577191
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 1\03 - Sinner (Live) July 22, 1981 - New York, NY - The Palladium.flac	Unsupported format or corrupted file	134402940034577191
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 1\01 - Commemoration Epitaph (Studio Demo) Demo From 1976's Sad Wings Of Destiny.flac	Unsupported format or corrupted file	134402940044404365
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1990 - Painkiller [CBS (U.K.) 467290]\10 - One Shot At Glory.flac	Unsupported format or corrupted file	134402940062247148
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1984 - Defenders Of The Faith [CBS (U.K.) 25713]\01.- Freewheel Burning.flac	Unsupported format or corrupted file	134402940175694352
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\03 - Love Zone.flac	Unsupported format or corrupted file	134402940202180209
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 2\10 - The Sentinel (Live) May 02, 1984 - Albuquerque, Nm - Tingley Coliseum.flac	Unsupported format or corrupted file	134402940202180209
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1997 - Jugulator [Steamhammer (DE) SPV 085-18782]\10 - Cathedral Spires.flac	Unsupported format or corrupted file	134402940220968229
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 1\04 - Revelations.flac	Unsupported format or corrupted file	134402940220968229
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2016 - Battle Cry [Columbia Sony Music (U.K.) 19439770642-28]\08 - Beyond The Realms Of Death (Live 01.08.2015 At Wacken Festival, Germany).flac	Unsupported format or corrupted file	134402940220968229
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 1\09 - Screaming For Vengeance (Live) November 24, 1982 - Tucson, AZ - Tucson Convention Center.flac	Unsupported format or corrupted file	134402940220968229
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\08 - In Between.flac	Unsupported format or corrupted file	134402940241567611
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1978 - Killing Machine [CBS (U.K.) 83135]\11 - Evil Fantasies.flac	Unsupported format or corrupted file	134402940317481229
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1981 - Point Of Entry [CBS (U.K.) 84834]\10 - On The Run.flac	Unsupported format or corrupted file	134402940454071098
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2014 - Redeemer Of Souls [Columbia Sony Music (U.K.) 88843 07243-2]\CD 1\03 - Halls Of Valhalla.flac	Unsupported format or corrupted file	134402940454071098
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1978 - Stained Class [CBS (U.K.) 82430]\09 - Heroes End.flac	Unsupported format or corrupted file	134402940494584130
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1984 - Defenders Of The Faith [CBS (U.K.) 25713]\06.- Eat Me Alive.flac	Unsupported format or corrupted file	134402940494611627
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2016 - Battle Cry [Columbia Sony Music (U.K.) 19439770642-28]\15 - Painkiller (Live 01.08.2015 At Wacken Festival, Germany).flac	Unsupported format or corrupted file	134402940518247922
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\09 - Feed On Me.flac	Unsupported format or corrupted file	134402940626314158
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 2\06 - Hope.flac	Unsupported format or corrupted file	134402940626329184
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1976 - Sad Wings Of Destiny [Gull Records GULP 1015]\09 - Island Of Domination.flac	Unsupported format or corrupted file	134402940716857101
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 2\12 - All Guns Blazing (Live) August 17, 1991 - Montreal, QC, Canada - Forum De Montreal.flac	Unsupported format or corrupted file	134402941137810800
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1978 - Stained Class [CBS (U.K.) 82430]\05 - Invader.flac	Unsupported format or corrupted file	134402941143896054
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 1\05 - The Four Horsemen.flac	Unsupported format or corrupted file	134402941143896054
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\10 - Monsters Of Rock.flac	Unsupported format or corrupted file	134402941161168082
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1979 - Unleashed In The East [CBS (U.K.) 83852]\05 - The Green Manalishi (With The Two-pronged Crown).flac	Unsupported format or corrupted file	134402941622590336
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1979 - Unleashed In The East [CBS (U.K.) 83852]\03 - Sinner.flac	Unsupported format or corrupted file	134402941650952615
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 2\10 - Future Of Mankind.flac	Unsupported format or corrupted file	134402941705677490
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2018 - Firepower [Columbia Sony Music (U.K.) 19075 80738-2]\06 - Children Of The Sun.flac	Unsupported format or corrupted file	134402941713434188
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\02 - One On One.flac	Unsupported format or corrupted file	134402941737983415
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1981 - Point Of Entry [CBS (U.K.) 84834]\01 - Heading Out To The Highway.flac	Unsupported format or corrupted file	134402941806771351
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\02 - Heavy Metal.flac	Unsupported format or corrupted file	134402941833210906
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1990 - Painkiller [CBS (U.K.) 467290]\06 - Night Crawler.flac	Unsupported format or corrupted file	134402941849466574
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1997 - Jugulator [Steamhammer (DE) SPV 085-18782]\08 - Abductors.flac	Unsupported format or corrupted file	134402941849466574
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\06 - Devil Digger.flac	Unsupported format or corrupted file	134402941849476628
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\07 - Bloodsuckers.flac	Unsupported format or corrupted file	134402941849476628
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 1\08 - Pestilence And Plague.flac	Unsupported format or corrupted file	134402941849486623
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 2\08 - Troubleshooter (Live) World Wide Blitz Tour - February 29, 1981 - Wiesbaden, Germany - Rhein-Main-Halle.flac	Unsupported format or corrupted file	134402941849489772
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\03 - Hell Is Home.flac	Unsupported format or corrupted file	134402941868217916
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2016 - Battle Cry [Columbia Sony Music (U.K.) 19439770642-28]\14 - You've Got Another Thing Coming (Live 01.08.2015 At Wacken Festival, Germany).flac	Unsupported format or corrupted file	134402941934274100
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1986 - Turbo [CBS (U.K.) 26641]\06 - Out In The Cold.flac	Unsupported format or corrupted file	134402942035540391
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1990 - Painkiller [CBS (U.K.) 467290]\07 - Between The Hammer & The Anvil.flac	Unsupported format or corrupted file	134402942075723154
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2001 - Demolition [Steamhammer (DE) SPV 085-72422]\12 - Cyberface.flac	Unsupported format or corrupted file	134402942093173283
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\05 - Hard As Iron.flac	Unsupported format or corrupted file	134402942113535834
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 1\06 - Genocide (Live) May 09, 1978 - Cleveland, OH - Agora Theatre.flac	Unsupported format or corrupted file	134402942113562569
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1988 - Ram It Down [CBS (U.K.) 461108]\08 - Johnny B. Goode.flac	Unsupported format or corrupted file	134402942133535216
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2014 - Redeemer Of Souls [Columbia Sony Music (U.K.) 88843 07243-2]\CD 1\10 - Crossfire.flac	Unsupported format or corrupted file	134402942162563985
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2005 - Angel Of Retribution [Sony Music (U.K.) 519300]\05 - Demonizer.flac	Unsupported format or corrupted file	134402942174145830
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 1\11 - Victim Of Changes (Live) June 07, 1981 - Odessa, TX - Ector County Coliseum.flac	Unsupported format or corrupted file	134402942212320259
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2008 - Nostradamus [Sony BMG (U.K.) 88697 31559-2]\CD 2\07 - New Beginnings.flac	Unsupported format or corrupted file	134402942290205636
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2018 - Firepower [Columbia Sony Music (U.K.) 19075 80738-2]\04 - Never The Heroes.flac	Unsupported format or corrupted file	134402942327863307
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2021 - Beyond Live & Rare [Columbia Sony Music (U.K.) 19439770642]\CD 2\01 - Tyrant (Live) June 07, 1981 - Odessa, Tx - Ector County Coliseum.flac	Unsupported format or corrupted file	134402942327863307
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\2005 - Angel Of Retribution [Sony Music (U.K.) 519300]\08 - Hellrider.flac	Unsupported format or corrupted file	134402942473799777
+file://D:\Music\Fates Warning\01 - Studio Albums\1985 - The Spectre Within\03. Without A Trace.mp3	Unsupported format or corrupted file	134403183644356257
+file://D:\Music\Fates Warning\01 - Studio Albums\2016 - Theories Of Flight (Limited Edition)\CD - 1\02. Seven Stars.mp3	Unsupported format or corrupted file	134403183644449326
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 1\03. Fata Morgana.mp3	Unsupported format or corrupted file	134403183644537829
+file://D:\Music\Fates Warning\01 - Studio Albums\1984 - Night On Brocken\03. Kiss Of Death.mp3	Unsupported format or corrupted file	134403183651848412
+file://D:\Music\Fates Warning\01 - Studio Albums\1985 - The Spectre Within\07. Epitaph.mp3	Unsupported format or corrupted file	134403183651969601
+file://D:\Music\Fates Warning\02 - Remastered\1984 - Night On Brocken (Remastered 2002)\12. Kiss Of Death (Live At L'Amour 1985).mp3	Unsupported format or corrupted file	134403183652064857
+file://D:\Music\Fates Warning\03 - Live Albums\1998 - Still Life (Live)\CD - 2\02. The Eleventh Hour.mp3	Unsupported format or corrupted file	134403183652251019
+file://D:\Music\Fates Warning\02 - Remastered\1989 - Perfect Symmetry (Remastered 2008)\CD - 2\06. The Arena (Pre-Production Demo 1989).mp3	Unsupported format or corrupted file	134403183662687219
+file://D:\Music\Fates Warning\01 - Studio Albums\2013 - Darkness In A Different Light (Special Edition)\CD - 2 - Bonus Disc\02. Falling Further.mp3	Unsupported format or corrupted file	134403183664772468
+file://D:\Music\Fates Warning\02 - Remastered\1988 - No Exit (Remastered 2007)\04. In A Word.mp3	Unsupported format or corrupted file	134403183664877553
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 1\01. The Sorceress.mp3	Unsupported format or corrupted file	134403183664966086
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 1\05. Prelude to Ruin.mp3	Unsupported format or corrupted file	134403183665062796
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 2\07. Time Long Past.mp3	Unsupported format or corrupted file	134403183665147878
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\12. Damnation.mp3	Unsupported format or corrupted file	134403183665240235
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 2 - Inside Out\12. Shelter Me (Demo).mp3	Unsupported format or corrupted file	134403183665335662
+file://D:\Music\Fates Warning\02 - Remastered\1984 - Night On Brocken (Remastered 2002)\07. Shadowfax.mp3	Unsupported format or corrupted file	134403183672336249
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 1\11. A Pleasant Shade Of Gray - Part XI.mp3	Unsupported format or corrupted file	134403183672460435
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 1\12. Epitaph.mp3	Unsupported format or corrupted file	134403183672561388
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\13. Circles (Unreleased).mp3	Unsupported format or corrupted file	134403183672666452
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 1 - Disconnected\03. So.mp3	Unsupported format or corrupted file	134403183672755252
+file://D:\Music\Fates Warning\02 - Remastered\1984 - Night On Brocken (Remastered 2002)\03. Kiss Of Death.mp3	Unsupported format or corrupted file	134403183688291115
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 1\01. Leave The Past Behind.mp3	Unsupported format or corrupted file	134403183688386528
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 1\05. Point Of View.mp3	Unsupported format or corrupted file	134403183688481682
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 1\04. Shelter Me.mp3	Unsupported format or corrupted file	134403183688584556
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 2\08. A Pleasant Shade Of Gray - Part VIII (Live).mp3	Unsupported format or corrupted file	134403183688679642
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 3\02. Instrumental Writing Demo 1995.mp3	Unsupported format or corrupted file	134403183688758401
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 1 - Disconnected\09. It's Over (Shutdown Demo).mp3	Unsupported format or corrupted file	134403183688941036
+file://D:\Music\Fates Warning\01 - Studio Albums\1989 - Perfect Symmetry\02. Through Different Eyes.mp3	Unsupported format or corrupted file	134403183695182705
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 2\10. Eye To Eye (Demo).mp3	Unsupported format or corrupted file	134403183695312913
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 1\05. Prelude To Ruin.mp3	Unsupported format or corrupted file	134403183702055645
+file://D:\Music\Fates Warning\03 - Live Albums\1998 - Still Life (Live)\CD - 1\02. A Pleasant Shade Of Gray - Part II.mp3	Unsupported format or corrupted file	134403183702240835
+file://D:\Music\Fates Warning\04 - Singles\1994 - Pale Fire (Single)\02. Monument (Edit).mp3	Unsupported format or corrupted file	134403183702345892
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 1 - Disconnected\07. Disconnected (Part II).mp3	Unsupported format or corrupted file	134403183715428691
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 2 - Inside Out\09. Monument.mp3	Unsupported format or corrupted file	134403183715538942
+file://D:\Music\Fates Warning\02 - Remastered\1989 - Perfect Symmetry (Remastered 2008)\CD - 1\05. At Fates Hands.mp3	Unsupported format or corrupted file	134403183721119393
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 1 - Disconnected\05. Something From Nothing.mp3	Unsupported format or corrupted file	134403183721209394
+file://D:\Music\Fates Warning\02 - Remastered\1984 - Night On Brocken (Remastered 2002)\10. Last Call (Misfit Demo 1984).mp3	Unsupported format or corrupted file	134403183728434378
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 2\05. Damnation (Live).mp3	Unsupported format or corrupted file	134403183728534682
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 2\06. Nothing Left To Say (Live).mp3	Unsupported format or corrupted file	134403183728630095
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 1\09. The Apparition.mp3	Unsupported format or corrupted file	134403183728796898
+file://D:\Music\Fates Warning\02 - Remastered\1985 - The Spectre Within (Remastered 2002)\09. The Apparition (Rehearsal 1985).mp3	Unsupported format or corrupted file	134403183729980566
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 1\02. Valley Of The Dolls.mp3	Unsupported format or corrupted file	134403183741566542
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 1\08. The Road Goes On Forever.mp3	Unsupported format or corrupted file	134403183748418883
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 1\06. A Pleasant Shade Of Gray - Part VI.mp3	Unsupported format or corrupted file	134403183748524610
+file://D:\Music\Fates Warning\01 - Studio Albums\1997 - A Pleasant Shade Of Gray (Japanese Edition)\09. A Pleasant Shade Of Gray - Part IX.mp3	Unsupported format or corrupted file	134403183754600426
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 2\12. Point Of View (Demo).mp3	Unsupported format or corrupted file	134403183754725545
+file://D:\Music\Fates Warning\03 - Live Albums\1998 - Still Life (Live)\CD - 2\01. The Ivory Gate Of Dreams.mp3	Unsupported format or corrupted file	134403183762153369
+file://D:\Music\Fates Warning\05 - Compilations\2010 - A Handful Of Fate (Compilation)\12. A Handful Of Doubt.mp3	Unsupported format or corrupted file	134403183765652198
+file://D:\Music\Fates Warning\01 - Studio Albums\1997 - A Pleasant Shade Of Gray (Japanese Edition)\11. A Pleasant Shade Of Gray - Part XI.mp3	Unsupported format or corrupted file	134403183800363669
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 2\08. Through Different Eyes (Live).mp3	Unsupported format or corrupted file	134403183800467409
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 3\01. Pre Production Demo 1996.mp3	Unsupported format or corrupted file	134403183800547587
+file://D:\Music\Fates Warning\03 - Live Albums\1998 - Still Life (Live)\CD - 1\07. A Pleasant Shade Of Gray - Part VII.mp3	Unsupported format or corrupted file	134403183800647718
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 1 - Disconnected\10. Under The Milky Way.mp3	Unsupported format or corrupted file	134403183800758163
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 2 - Inside Out\03. The Strand.mp3	Unsupported format or corrupted file	134403183800840395
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 1\06. Giant's Lore (Heart Of Winter).mp3	Unsupported format or corrupted file	134403183805438230
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 1\04. A Pleasant Shade Of Gray - Part IV.mp3	Unsupported format or corrupted file	134403183807884421
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 2\01. Outside Looking In (Live).mp3	Unsupported format or corrupted file	134403183818776931
+file://D:\Music\Fates Warning\02 - Remastered\1985 - The Spectre Within (Remastered 2002)\01. Traveler In Time.mp3	Unsupported format or corrupted file	134403183819995443
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 2\07. A Pleasant Shade Of Gray - Part VII (Live).mp3	Unsupported format or corrupted file	134403183820093737
+file://D:\Music\Fates Warning\02 - Remastered\1988 - No Exit (Remastered 2007)\10. The Ivory Gate Of Dreams - V. Ivory Tower.mp3	Unsupported format or corrupted file	134403183823790084
+file://D:\Music\Fates Warning\01 - Studio Albums\1986 - Awaken The Guardian\02. Valley Of The Dolls.mp3	Unsupported format or corrupted file	134403183835410106
+file://D:\Music\Fates Warning\02 - Remastered\1985 - The Spectre Within (Remastered 2002)\06. Kyrie Eleison.mp3	Unsupported format or corrupted file	134403183835520310
+file://D:\Music\Fates Warning\02 - Remastered\1989 - Perfect Symmetry (Remastered 2008)\CD - 1\01. Part Of The Machine.mp3	Unsupported format or corrupted file	134403183835640429
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 2\09. Die Young (Live).mp3	Unsupported format or corrupted file	134403183838886584
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 2\03. Fata Morgana.mp3	Unsupported format or corrupted file	134403183845486801
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 2\09. Island In The Stream (Demo).mp3	Unsupported format or corrupted file	134403183862111732
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\03. Through Different Eyes.mp3	Unsupported format or corrupted file	134403183864096469
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 1\04. Guardian.mp3	Unsupported format or corrupted file	134403183874011336
+file://D:\Music\Fates Warning\01 - Studio Albums\1989 - Perfect Symmetry\08. Nothing Left To Say.mp3	Unsupported format or corrupted file	134403183884639196
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\14. The Eleventh Hour.mp3	Unsupported format or corrupted file	134403183884786517
+file://D:\Music\Fates Warning\05 - Compilations\2010 - A Handful Of Fate (Compilation)\09. Outside Looking In.mp3	Unsupported format or corrupted file	134403183884881604
+file://D:\Music\Fates Warning\02 - Remastered\1985 - The Spectre Within (Remastered 2002)\10. Kyrie Eleison (Dickie Demo 1985).mp3	Unsupported format or corrupted file	134403183886150053
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 1\07. Face The Fear.mp3	Unsupported format or corrupted file	134403183899373216
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 2\03. The Eleventh Hour (Live).mp3	Unsupported format or corrupted file	134403183899463852
+file://D:\Music\Fates Warning\02 - Remastered\1989 - Perfect Symmetry (Remastered 2008)\CD - 2\09. Part Of The Machine (Early Instrumental Demo 1988).mp3	Unsupported format or corrupted file	134403183902401308
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 2\09. Damnation.mp3	Unsupported format or corrupted file	134403183903611229
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 1\03. Eye To Eye.mp3	Unsupported format or corrupted file	134403183908799339
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 2\12. Epitaph.mp3	Unsupported format or corrupted file	134403183908924561
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\02. The Apparition.mp3	Unsupported format or corrupted file	134403183919287158
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\07. Eye To Eye.mp3	Unsupported format or corrupted file	134403183924134364
+file://D:\Music\Fates Warning\02 - Remastered\1988 - No Exit (Remastered 2007)\09. The Ivory Gate Of Dreams - IV. Quietus.mp3	Unsupported format or corrupted file	134403183928226418
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\09. At Fate's Finger (Unreleased).mp3	Unsupported format or corrupted file	134403183928389361
+file://D:\Music\Fates Warning\02 - Remastered\1989 - Perfect Symmetry (Remastered 2008)\CD - 1\06. The Arena.mp3	Unsupported format or corrupted file	134403183932183054
+file://D:\Music\Fates Warning\05 - Compilations\2010 - A Handful Of Fate (Compilation)\01. Damnation.mp3	Unsupported format or corrupted file	134403183932292112
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 2\01. The Sorceress (Demo).mp3	Unsupported format or corrupted file	134403183952214681
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 2\05. Face The Fear (Live).mp3	Unsupported format or corrupted file	134403183957716156
+file://D:\Music\Fates Warning\02 - Remastered\1984 - Night On Brocken (Remastered 2002)\02. The Calling.mp3	Unsupported format or corrupted file	134403183971070572
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 2\11. Kyrie Eleison.mp3	Unsupported format or corrupted file	134403183981488073
+file://D:\Music\Fates Warning\02 - Remastered\1985 - The Spectre Within (Remastered 2002)\02. Orphan Gypsy.mp3	Unsupported format or corrupted file	134403183983790992
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 1\05. Island In The Stream.mp3	Unsupported format or corrupted file	134403183991449263
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 1\06. Down To The Wire.mp3	Unsupported format or corrupted file	134403183991449263
+file://D:\Music\Fates Warning\02 - Remastered\1985 - The Spectre Within (Remastered 2002)\05. The Apparition.mp3	Unsupported format or corrupted file	134403183996186438
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 1\08. A Pleasant Shade Of Gray - Part VIII.mp3	Unsupported format or corrupted file	134403184000336881
+file://D:\Music\Fates Warning\01 - Studio Albums\2016 - Theories Of Flight (Limited Edition)\CD - 1\04. The Light And Shade Of Things.mp3	Unsupported format or corrupted file	134403184008780029
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 2\03. Eleventh Hour (Live).mp3	Unsupported format or corrupted file	134403184013792850
+file://D:\Music\Fates Warning\03 - Live Albums\2017 - Awaken The Guardian Live (Live)\CD - 2\06. Giant's Lore (Heart of Winter).mp3	Unsupported format or corrupted file	134403184013897905
+file://D:\Music\Fates Warning\02 - Remastered\1989 - Perfect Symmetry (Remastered 2008)\CD - 1\03. Static Acts.mp3	Unsupported format or corrupted file	134403184016509828
+file://D:\Music\Fates Warning\02 - Remastered\1997 - A Pleasant Shade Of Gray (Remastered 2015)\CD - 2\13. We Only Say Goodbye (Live).mp3	Unsupported format or corrupted file	134403184032870935
+file://D:\Music\Fates Warning\05 - Compilations\2010 - A Handful Of Fate (Compilation)\11. One.mp3	Unsupported format or corrupted file	134403184032973230
+file://D:\Music\Fates Warning\02 - Remastered\1994 - Inside Out (Remastered 2012)\CD - 2\12. Circles (Unreleased).mp3	Unsupported format or corrupted file	134403184043412363
+file://D:\Music\Fates Warning\05 - Compilations\2010 - A Handful Of Fate (Compilation)\07. Life In Still Water.mp3	Unsupported format or corrupted file	134403184068512877
+file://D:\Music\Fates Warning\02 - Remastered\1986 - Awaken The Guardian (Remastered 2005)\CD - 2\08. Guardian (Live).mp3	Unsupported format or corrupted file	134403184110873382
+file://D:\Music\Fates Warning\02 - Remastered\1991 - Parallels (Remastered 2010)\CD - 1\07. Don't Follow Me.mp3	Unsupported format or corrupted file	134403184123735265
+file://D:\Music\Fates Warning\02 - Remastered\1988 - No Exit (Remastered 2007)\05. Shades Of Heavenly Death.mp3	Unsupported format or corrupted file	134403184147117079
+file://D:\Music\Fates Warning\05 - Compilations\2006 - Disconnected ⁄ Inside Out (Compilation)\CD - 2 - Inside Out\08. Inward Bound (Instrumental).mp3	Unsupported format or corrupted file	134403184152324833
+file://D:\Music\Fates Warning\03 - Live Albums\1998 - Still Life (Live)\CD - 1\06. A Pleasant Shade Of Gray - Part VI.mp3	Unsupported format or corrupted file	134403184191989557
+file://D:\Music\Fates Warning\03 - Live Albums\1998 - Still Life (Live)\CD - 2\05. At Fate's Hands.mp3	Unsupported format or corrupted file	134403184200930103
+file://D:\Music\Fates Warning\05 - Compilations\1995 - Chasing Time (Compilation)\06. Quietus.mp3	Unsupported format or corrupted file	134403184211119539
+file://D:\Music\Fates Warning\01 - Studio Albums\1985 - The Spectre Within\01. Traveler In Time.mp3	Unsupported format or corrupted file	134403184278016708
+file://D:\Music\Fates Warning\02 - Remastered\1984 - Night On Brocken (Remastered 2002)\01. Buried Alive.mp3	Unsupported format or corrupted file	134403184336039687
+file://D:\Music\Fates Warning\01 - Studio Albums\1989 - Perfect Symmetry\06. The Arena.mp3	Unsupported format or corrupted file	134403184409431679
+file://D:\Music\Fates Warning\01 - Studio Albums\1991 - Parallels\06. We Only Say Goodbye.mp3	Unsupported format or corrupted file	134403184409545004
+file://D:\Music\Fates Warning\01 - Studio Albums\1991 - Parallels\04. The Eleventh Hour.mp3	Unsupported format or corrupted file	134403184426116053
+file://D:\Music\Fates Warning\01 - Studio Albums\1994 - Inside Out\08. Inward Bound (Instrumental).mp3	Unsupported format or corrupted file	134403184426248217
+file://D:\Music\Fates Warning\01 - Studio Albums\1997 - A Pleasant Shade Of Gray (Japanese Edition)\13. A Pleasant Shade Of Gray - Part II (Remix).mp3	Unsupported format or corrupted file	134403184438344657
+file://D:\Music\Fates Warning\01 - Studio Albums\2016 - Theories Of Flight (Limited Edition)\CD - 1\01. From The Rooftops.mp3	Unsupported format or corrupted file	134403184452534785
+file://D:\Music\Fates Warning\01 - Studio Albums\2000 - Disconnected\03. So.mp3	Unsupported format or corrupted file	134403184463758736
+file://D:\Music\Fates Warning\01 - Studio Albums\1997 - A Pleasant Shade Of Gray (Japanese Edition)\05. A Pleasant Shade Of Gray - Part V.mp3	Unsupported format or corrupted file	134403184466037851
+file://D:\Music\Fates Warning\01 - Studio Albums\1989 - Perfect Symmetry\04. A World Apart.mp3	Unsupported format or corrupted file	134403184478178785
+file://D:\Music\Fates Warning\01 - Studio Albums\2016 - Theories Of Flight (Limited Edition)\CD - 1\06. Like Stars Our Eyes Have Seen.mp3	Unsupported format or corrupted file	134403184478283233
+file://D:\Music\Fates Warning\01 - Studio Albums\1997 - A Pleasant Shade Of Gray (Japanese Edition)\02. A Pleasant Shade Of Gray - Part II.mp3	Unsupported format or corrupted file	134403184480385755
+file://D:\Music\Fates Warning\01 - Studio Albums\2013 - Darkness In A Different Light (Special Edition)\CD - 1\04. Falling.mp3	Unsupported format or corrupted file	134403184492273004
+file://D:\Music\Fates Warning\01 - Studio Albums\2004 - FWX\05. Heal Me.mp3	Unsupported format or corrupted file	134403184500490712
+file://D:\Music\Buffalo Tom\A-Sides (1988-1999) (2000)\A-Sides (1988-1999).cue	Error parsing cuesheet: invalid index list (line 34)	134403333406683281
+file://D:\Music\Coil\1984 - Transparent (GB - Threshold House LOCI CD 13 - 1997)\Zos Kia_Coil - Transparent.cue	Error parsing cuesheet: invalid index list	134403333418966655
+file://D:\Music\Coil\1986 - Horse Rotorvator (GB - Some Bizzare ROTA CD 1 - 1997)\Coil - Horse Rotorvator.cue	Error parsing cuesheet: invalid index list (line 25)	134403333420501088
+file://D:\Music\Coil\1987 - Gold Is the Metal (With the Broadest Shoulders) (GB - Threshold House LOCI CD11 - 1996)\Coil - Gold Is the Metal (With the Broadest Shoulders).cue	Error parsing cuesheet: invalid index list (line 61)	134403333422067930
+file://D:\Music\Coil\1990 - Unnatural History (Compilation Tracks Compiled)\Coil - Unnatural History.cue	Error parsing cuesheet: invalid index list (line 19)	134403333424628170
+file://D:\Music\Coil\1991 - Love's Secret Domain\Love's Secret Domain.cue	Error parsing cuesheet: invalid index list (line 19)	134403333426184032
+file://D:\Music\Coil\1991 - The Snow EP (US - Wax Trax! Records TVT 8644 - 1993)\Coil - The Snow.cue	Error parsing cuesheet: invalid index list (line 22)	134403333426684321
+file://D:\Music\Coil\1992 - How to Destroy Angels (Remixed and Re-Recordings)\Coil - How to Destroy Angels.cue	Error parsing cuesheet: invalid index list (line 21)	134403333427285185
+file://D:\Music\Coil\1992 - Stolen and Contaminated Songs\Coil - Stolen and Contaminated Songs.cue	Error parsing cuesheet: invalid index list (line 20)	134403333428128734
+file://D:\Music\Coil\1994 - Born Again Pagans\Coil vs. ELpH - Born Again Pagans.cue	Error parsing cuesheet: invalid index list (line 21)	134403333428917878
+file://D:\Music\Coil\1994 - The Angelic Conversation\Coil - The Angelic Conversation.cue	Error parsing cuesheet: invalid index list (line 35)	134403333429752027
+file://D:\Music\Coil\1995 - Unnatural History II (Smiling in the Face Of Perversity)\Coil - Unnatural History II.cue	Error parsing cuesheet: invalid index list (line 20)	134403333431225309
+file://D:\Music\Coil\1995 - Windowpane & The Snow\Coil - Windowpane & The Snow.cue	Error parsing cuesheet: invalid index list (line 26)	134403333431916761
+file://D:\Music\Coil\1996 - A Thousand Lights in a Darkened Room\Black Light District - A Thousand Lights in a Darkened Room.cue	Error parsing cuesheet: invalid index list (line 21)	134403333433866365
+file://D:\Music\Coil\1997 - Unnatural History III (Joyful Participation in the Sorrows of the World)\Coil - Unnatural History III_ Joyful Participation in the Sorrows of the World.cue	Error parsing cuesheet: invalid index list (line 21)	134403333434786141
+file://D:\Music\Coil\1998 - Autumn Equinox EP\Coil - Autumn Equinox_ Amethyst Deceivers.cue	Error parsing cuesheet: invalid index list (line 20)	134403333435584154
+file://D:\Music\Coil\1998 - Spring Equinox EP\Coil - Spring Equinox_ Moon's Milk or Under an Unquiet Skull.cue	Error parsing cuesheet: invalid index list	134403333435916670
+file://D:\Music\Coil\1998 - Summer Solstice EP\Coil - Summer Solstice_ Bee Stings.cue	Error parsing cuesheet: invalid index list (line 21)	134403333436290906
+file://D:\Music\Coil\1999 - Winter Solstice EP\Coil - Winter Solstice_ North.cue	Error parsing cuesheet: invalid index list (line 21)	134403333437941497
+file://D:\Music\Coil\2000 - Astral Disaster (GB - Threshold House LOCI CD14 - 2000-1)\Coil - Astral Disaster.cue	Error parsing cuesheet: invalid index list (line 27)	134403333438604154
+file://D:\Music\Coil\2000 - Constant Shallowness Leads to Evil\Coil - Constant Shallowness Leads to Evil.cue	Error parsing cuesheet: invalid index list (line 20)	134403333439784490
+file://D:\Music\Coil\2000 - Musick to Play in The Dark, vol. 2\Coil - Musick to Play in The Dark, vol. 2.cue	Error parsing cuesheet: invalid index list (line 19)	134403333440250856
+file://D:\Music\Coil\2001 - Moon's Milk (In Four Phases)\disc a\Coil - Moon's Milk (In Four Phases).cue	Error parsing cuesheet: invalid index list (line 26)	134403333441321498
+file://D:\Music\Coil\2001 - Moon's Milk (In Four Phases)\disc b\Coil - Moon's Milk (In Four Phases).cue	Error parsing cuesheet: invalid index list (line 41)	134403333441787513
+file://D:\Music\Coil\2001 - Пособие Для Кончающих_Волос Злата\COIL - A Guide for Finishers_ A Golden Hair.cue	Error parsing cuesheet: invalid index list (line 49)	134403333442604318
+file://D:\Music\Coil\2001 - Пособие Для Начинающих_Глас Серебра\Coil - The Golden Hare With a Voice of Silver.cue	Error parsing cuesheet: invalid index list (line 25)	134403333443299255
+file://D:\Music\Coil\2002 - The Remote Viewer (GB - Threshold House thbkk 01 - 2006-8-21)\disc a\Coil - The Remote Viewer.cue	Error parsing cuesheet: invalid index list (line 20)	134403333443988331
+file://D:\Music\Coil\2002 - The Remote Viewer (GB - Threshold House thbkk 01 - 2006-8-21)\disc b\Coil - The Remote Viewer.cue	Error parsing cuesheet: invalid index list	134403333444173618
+file://D:\Music\Coil\2004 - ANS\DISC A\Coil - ANS.cue	Error parsing cuesheet: invalid index list (line 20)	134403333447787809
+file://D:\Music\Coil\2004 - ANS\DISC B\Coil - ANS.cue	Error parsing cuesheet: invalid index list	134403333447927801
+file://D:\Music\Coil\2004 - ANS\DISC C\Coil - ANS.cue	Error parsing cuesheet: invalid index list	134403333448073478
+file://D:\Music\Coil\2005 - The Ape of Naples\Coil - The Ape of Naples.cue	Error parsing cuesheet: invalid index list (line 25)	134403333451251294
+file://D:\Music\Coil\2005 - The Melancholy Mad Tenant (GB - Black Rose Recordings BRCD 05-1007 - 2005-9)\Various Artists - The Melancholy Mad Tenant.cue	Error parsing cuesheet: invalid index list (line 20)	134403333452004109
+file://D:\Music\Judas Priest  - Discography 1974-2021 [FLAC] vtwin88cube\1979 - Unleashed In The East [CBS (U.K.) 83852]\Unleashed In The East (Live in Japan).cue	Error parsing cuesheet: invalid index list (line 23)	134403333567998310
+file://D:\Music\Minor Threat\Complete Discography.cue	Error parsing cuesheet: invalid index list (line 20)	134403333616068418
+file://D:\Music\Pink Floyd\Boxsets Remastered\2007 Oh ByThe Way (16CD Box EMI 50999 511267 2 8, 511 2672 EU) (Remastered)\1983 The Final Cut\12 Not Now John.flac	Unsupported format or corrupted file	134403333698301076
+file://D:\Music\Pink Floyd\Boxsets Remastered\2011 Discovery (16CD Box EMI Music Japan TOCP-71147~62) (Remastered)\1994 The Division Bell\Pink Floyd - The Division Bell.flac	Unsupported format or corrupted file	134403333698460157
+file://D:\Music\Pink Floyd\Boxsets Remastered\2012 The Wall (6CD Immersion Edition EMI 5099902943923 USА) (Remastered)\CD6 Demos\06. PROGRAMME 1 - In The Flesh (Band Demo).flac	Unsupported format or corrupted file	134403333698512867
+file://D:\Music\Type O Negative\Type O Negative - Bloody Kisses 1993\Bloody Kisses [Expanded].cue	Error parsing cuesheet: invalid index list (line 49)	134403333727549846
+file://D:\Music\Type O Negative\Type O Negative - Slow Deep and Hard 1991\Slow, Deep And Hard.cue	Error parsing cuesheet: invalid index list (line 20)	134403333729907436
+file://D:\Music\Type O Negative\Type O Negative - The Origin of the Feces 1992\The Origin Of The Feces.cue	Error parsing cuesheet: invalid index list (line 29)	134403333730366931
+file://D:\Music\Bathory - 16 Album\Bathory - 2001 - Destroyer Of Worlds\01_Lake Of Fire.mp3	Unsupported format or corrupted file	134403336135179892
+file://D:\Music\Bathory - 16 Album\Bathory - 1987 - Under the sign of the black mark\07.Chariots of fire.mp3	Unsupported format or corrupted file	134403336197241295
+file://D:\Music\Bathory - 16 Album\Bathory - 2003 - Nordland II\09. The Wheel Of Sun.mp3	Unsupported format or corrupted file	134403336263259507
+file://D:\Music\Bathory - 16 Album\Bathory - The True Black Essence History (Bootleg)\07_Bathory_-_Valhalla-ABY.mp3	Unsupported format or corrupted file	134403336298894629
+file://D:\Music\Bathory - 16 Album\Bathory - 1993 - Jubileum Volume II\Bathory - 12 - Twilight Of The Gods.mp3	Unsupported format or corrupted file	134403336487371309
+file://D:\Music\Bathory - 16 Album\Bathory - 1991 - Twilight of the Gods\05 - To Enter Your Mountain.mp3	Unsupported format or corrupted file	134403336512244333
+file://D:\Music\Bathory - 16 Album\Bathory - 2003 - Nordland II\03. Sea Wolf.mp3	Unsupported format or corrupted file	134403336539962276
+file://D:\Music\Bathory - 16 Album\Bathory - 1984 - Bathory\Bathory - Raise the Dead.mp3	Unsupported format or corrupted file	134403336545686685
+file://D:\Music\Bathory - 16 Album\Bathory - 1992 - Jubileum Volume I\Bathory - 08 - A fine day to die.mp3	Unsupported format or corrupted file	134403336567022888
+file://D:\Music\Bathory - 16 Album\Bathory - 1995 - Octagon\05. Bathory - Grey.mp3	Unsupported format or corrupted file	134403336600930872
+file://D:\Music\Bathory - 16 Album\Bathory - 1991 - Twilight of the Gods\01 - Twilight Of The Gods.mp3	Unsupported format or corrupted file	134403336756305255
+file://D:\Music\Bathory - 16 Album\Bathory - 2001 - Destroyer Of Worlds\07_Death From Above.mp3	Unsupported format or corrupted file	134403336797904133
+file://D:\Music\Bathory - 16 Album\Bathory - 2002 - Nordland I\08_Great Hall Awaits A Fallen Brother.mp3	Unsupported format or corrupted file	134403336866922827
+file://D:\Music\Bathory - 16 Album\Bathory - 1998 - Jubileum Volume III\Bathory - 08 - The Stallion.mp3	Unsupported format or corrupted file	134403336913605859
+file://D:\Music\Bathory - 16 Album\Bathory - The True Black Essence History (Bootleg)\12_Bathory_-_Genocide-ABY.mp3	Unsupported format or corrupted file	134403336953031993
+file://D:\Music\Bathory - 16 Album\Bathory - 1985 - The Return\BATHORY - the return [09] - son of the damned.mp3	Unsupported format or corrupted file	134403337034618259
+file://D:\Music\Bathory - 16 Album\Bathory - 1987 - Under the sign of the black mark\05.Equimanthorn.mp3	Unsupported format or corrupted file	134403337133330555
+file://D:\Music\Bathory - 16 Album\Bathory - 1988 - Blood Fire Death\06 - For All Those Who Died.mp3	Unsupported format or corrupted file	134403337200404881
+file://D:\Music\Bathory - 16 Album\Bathory - 2002 - Nordland I\04_Dragons Breath.mp3	Unsupported format or corrupted file	134403337218367259
+file://D:\Music\Bathory - 16 Album\Bathory - 1996 - Blood on Ice\08.The Lake.mp3	Unsupported format or corrupted file	134403337302319554
+file://D:\Music\Bathory - 16 Album\Bathory - 1992 - Jubileum Volume I\Bathory - 13 - Under the runes.mp3	Unsupported format or corrupted file	134403337319084029
+file://D:\Music\Bathory - 16 Album\Bathory - 1994 - Requiem\07 - Suffocate.mp3	Unsupported format or corrupted file	134403337519708517
+file://D:\Music\Bathory - 16 Album\Bathory - 1993 - Jubileum Volume II\Bathory - 04 - The Golden Walls Of Heaven.mp3	Unsupported format or corrupted file	134403337768980756
+file://D:\Music\Bathory - 16 Album\Bathory - 1993 - Jubileum Volume II\Bathory - 09 - Raise The Dead.mp3	Unsupported format or corrupted file	134403337816696047
+file://D:\Music\Bathory - 16 Album\Bathory - 2002 - Nordland I\09_Mother Earth Father Thunder.mp3	Unsupported format or corrupted file	134403337847456463
+file://D:\Music\Bathory - 16 Album\Bathory - 1988 - Blood Fire Death\08 - Blood Fire Death.mp3	Unsupported format or corrupted file	134403337939743306
+file://D:\Music\Bathory - 16 Album\Bathory - 2003 - Nordland II\08. Flash Of The Silverhammer.mp3	Unsupported format or corrupted file	134403338062819533
+file://D:\Music\Bathory - 16 Album\Bathory - 1994 - Requiem\04 - War machine.mp3	Unsupported format or corrupted file	134403338204016599
+file://D:\Music\Bathory - 16 Album\Bathory - The True Black Essence History (Bootleg)\10_Bathory_-_Resolution_Greed-ABY.mp3	Unsupported format or corrupted file	134403338508413910
+file://D:\Music\Bathory - 16 Album\Bathory - 1984 - Bathory\Bathory - Hades.mp3	Unsupported format or corrupted file	134403338721146838
+file://D:\Music\Bathory - 16 Album\Bathory - 2003 - Nordland II\06. Death And Resurrection Of A Northern Son.mp3	Unsupported format or corrupted file	134403338738479867
+file://D:\Music\Bathory - 16 Album\Bathory - 1994 - Requiem\02 - Crosstitution.mp3	Unsupported format or corrupted file	134403338776123258
+file://D:\Music\Bathory - 16 Album\Bathory - 1995 - Octagon\08. Bathory - War Supply.mp3	Unsupported format or corrupted file	134403338982101053
